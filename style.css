@@ -1,0 +1,85 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY BACKGROUND */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 20px;
+  background: linear-gradient(135deg, #0a0f1c, #020617);
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+/* MAIN CARD CONTAINER */
+.container {
+  width: 95%;
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 25px;
+  background: rgba(20, 30, 60, 0.6);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+}
+
+/* TITLE */
+h1 {
+  font-size: 34px;
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+/* SUBJECT BUTTONS */
+button {
+  width: 100%;
+  padding: 18px;
+  margin-bottom: 15px;
+  font-size: 20px;
+  border: none;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: white;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 20px rgba(59,130,246,0.4);
+}
+
+/* HOVER EFFECT */
+button:hover {
+  transform: translateY(-3px) scale(1.02);
+  background: linear-gradient(135deg, #60a5fa, #3b82f6);
+}
+
+/* CLICK EFFECT */
+button:active {
+  transform: scale(0.98);
+}
+
+/* SPACING FIX */
+button:last-child {
+  margin-bottom: 0;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .container {
+    margin-top: 20px;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  button {
+    font-size: 19px;
+    padding: 16px;
+  }
+}
